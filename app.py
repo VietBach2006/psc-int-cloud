@@ -14,7 +14,7 @@ HTML_TEMPLATE = """
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cloud First App - {{ student_name }}</title>
+    <title>Cloud First App - {{ Bach }}</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -72,7 +72,7 @@ HTML_TEMPLATE = """
 <body>
     <div class="card">
         <div class="badge">● LIVE ON CLOUD</div>
-        <h1>Xin chào, {{ student_name }}!</h1>
+        <h1>Xin chào, {{ Viet Bach }}!</h1>
         <p class="subtitle">Ha ha ha - Ứng dụng đầu tiên của tôi đã thoát khỏi localhost và đang chạy trên hạ tầng đám mây.</p>
         
         <div class="metrics">
